@@ -1,0 +1,22 @@
+# Dependências e builds
+node_modules/
+dist/
+build/
+DerivedData/
+
+# Artefatos iOS
+*.xcarchive
+*.ipa
+xcuserdata/
+
+# Credenciais (nunca enviar ao GitHub)
+*.p12
+*.cer
+*.mobileprovision
+.env
+.env.*
+
+# Sistema e logs
+.DS_Store
+Thumbs.db
+*.log

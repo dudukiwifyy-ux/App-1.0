@@ -1,0 +1,88 @@
+name: iOS Build/IPA (AthleticaAI)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  ios:
+    runs-on: macos-15
+    timeout-minutes: 45
+    env:
+      PROJECT_PATH: AthleticaAI/AthleticaAI.xcodeproj
+      SCHEME: AthleticaAI
+      CONFIGURATION: Release
+      DERIVED_DATA: build/DerivedData
+      ARCHIVE_PATH: build/AthleticaAI.xcarchive
+      EXPORT_PATH: build/export
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Gerar projeto Xcode válido com XcodeGen
+        run: |
+          set -euo pipefail
+          brew install xcodegen
+          rm -rf "$PROJECT_PATH"
+          cat > AthleticaAI/project.yml << 'EOF'
+          name: AthleticaAI
+          options:
+            bundleIdPrefix: com.athletica
+          targets:
+            AthleticaAI:
+              type: application
+              platform: iOS
+              deploymentTarget: "17.0"
+              sources:
+                - path: AthleticaAI
+              settings:
+                base:
+                  PRODUCT_BUNDLE_IDENTIFIER: com.athletica.ai
+                  MARKETING_VERSION: "1.0"
+                  CURRENT_PROJECT_VERSION: "1"
+                  GENERATE_INFOPLIST_FILE: YES
+                  ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+                  ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+          EOF
+          cd AthleticaAI
+          xcodegen generate
+          cd ..
+          xcodebuild -list -project "$PROJECT_PATH"
+
+      - name: Archive (Sem Assinatura)
+        run: |
+          set -o pipefail
+          xcodebuild archive \
+            -project "$PROJECT_PATH" \
+            -scheme "$SCHEME" \
+            -configuration "$CONFIGURATION" \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$ARCHIVE_PATH" \
+            -derivedDataPath "$DERIVED_DATA" \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            AD_HOC_CODE_SIGNING_ALLOWED=YES \
+            DEVELOPMENT_TEAM="" \
+            PROVISIONING_PROFILE_SPECIFIER="" | tee build-archive.log
+
+      - name: Empacotar IPA
+        run: |
+          set -euo pipefail
+          mkdir -p "$EXPORT_PATH" build/Payload
+          cp -r "$ARCHIVE_PATH/Products/Applications/"*.app build/Payload/
+          cd build
+          zip -r "../$EXPORT_PATH/AthleticaAI-unsigned.ipa" Payload
+          ls -lh "../$EXPORT_PATH"
+
+      - name: Upload logs and artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: athleticaai-ios-build
+          path: |
+            build-archive.log
+            build/export
+          if-no-files-found: warn

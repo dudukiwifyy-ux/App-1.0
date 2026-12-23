@@ -1,0 +1,552 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5D5CD641A915465389CD00C8 /* AthleticaAIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 144E95C8E160449FB0319128 /* AthleticaAIApp.swift */; };
+		7E45B1FEB5F6461B8D7DAF66 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04F704CA22234BDB932FEEA7 /* ContentView.swift */; };
+		1C7EC41B295848CA9572FB9D /* ExerciseCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = E05CD496B8084E5C9EAC04A2 /* ExerciseCatalog.swift */; };
+		95C2E7B9F76145589A5BCA02 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0092E91B05F743D8A725A4C1 /* Components.swift */; };
+		6D9B6378CBF84EF09A310BD0 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 271D01B0558F449693B9AABF /* Theme.swift */; };
+		65072E0BB7AF4F449EF9D050 /* Exercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B5A4470D22D438BB3A57690 /* Exercise.swift */; };
+		2AB872AEE49D49CFAB60690A /* ProgressModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4698C04027F74449B51D6B02 /* ProgressModels.swift */; };
+		9CD1CE6EDF3B410B8D529E32 /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF6A7EE471B646358DD25E9F /* UserProfile.swift */; };
+		A415FC3FC3774E42BFDA23EB /* WorkoutModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26C86D409FAD4F338C8C882A /* WorkoutModels.swift */; };
+		0C74A770C118484BB3E7DDBE /* AIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4196F7EE32DA4BC9BDA7F757 /* AIService.swift */; };
+		6F965DFBA0D543FF8113D7E8 /* ProgressAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70C15B27A00B4919AD994BA1 /* ProgressAnalyzer.swift */; };
+		036A3C1626A343EE9A422A12 /* WorkoutGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 253D373C183D4788927892DE /* WorkoutGenerator.swift */; };
+		E339C81BE4754EBDAC3323F7 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDBDA7B80B174D71AF01D191 /* AppStore.swift */; };
+		4EEA174323CC4EC6B8D72DCE /* AssistantView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 410DE8AAEAFC4D12BF264E9B /* AssistantView.swift */; };
+		47BA57B7BA3E482885B9F405 /* ExerciseDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0609B3A3E24F4E05A4F95A42 /* ExerciseDetailView.swift */; };
+		476789E09EEA471BB4D04081 /* ExerciseLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F69FEC0DA184FC3B2342E20 /* ExerciseLibraryView.swift */; };
+		C7E0EB42909B4E4AA45E7F70 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 225E23627F4E4716ADD8DF9A /* HomeView.swift */; };
+		1D5D34FB2D814337ADF937CE /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A83674146CD426F9DFE7855 /* OnboardingView.swift */; };
+		91D21559C5B947FD8A992E4B /* EditProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FBE90E515F44C3882E7A5A2 /* EditProfileView.swift */; };
+		CD234F81D2A842CAA1E44451 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C1E114CA93E4716B4182325 /* ProfileView.swift */; };
+		9F80A6E0830E44B59B1033BC /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83100A2AA3534394A1CC7FE5 /* SettingsView.swift */; };
+		6723756FA248441BAB0B19FC /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C7BF764D0174760974E784D /* HistoryView.swift */; };
+		53F4943EA3024B499057E7D0 /* ProgressDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B25CC346C3F447691FE4E5B /* ProgressDashboardView.swift */; };
+		9C4263B5F4B14C71880307C4 /* WeeklyPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F2E9B87256F46E1ACE75614 /* WeeklyPlanView.swift */; };
+		6E36AD2F64F0477DABBEA8FF /* WorkoutSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D19A10103A964D9D9FF6477F /* WorkoutSessionView.swift */; };
+		A901FA6CD07342EAA2B575C7 /* WorkoutSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A473A093F584A1C9FBBF0DC /* WorkoutSheets.swift */; };
+		BA5B4313AF124ADAAFA0D9B8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5449889017404F1591BC62EB /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		144E95C8E160449FB0319128 /* AthleticaAIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AthleticaAIApp.swift"; sourceTree = "<group>"; };
+		04F704CA22234BDB932FEEA7 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView.swift"; sourceTree = "<group>"; };
+		E05CD496B8084E5C9EAC04A2 /* ExerciseCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ExerciseCatalog.swift"; sourceTree = "<group>"; };
+		0092E91B05F743D8A725A4C1 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components.swift"; sourceTree = "<group>"; };
+		271D01B0558F449693B9AABF /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Theme.swift"; sourceTree = "<group>"; };
+		2B5A4470D22D438BB3A57690 /* Exercise.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Exercise.swift"; sourceTree = "<group>"; };
+		4698C04027F74449B51D6B02 /* ProgressModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProgressModels.swift"; sourceTree = "<group>"; };
+		AF6A7EE471B646358DD25E9F /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UserProfile.swift"; sourceTree = "<group>"; };
+		26C86D409FAD4F338C8C882A /* WorkoutModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WorkoutModels.swift"; sourceTree = "<group>"; };
+		4196F7EE32DA4BC9BDA7F757 /* AIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AIService.swift"; sourceTree = "<group>"; };
+		70C15B27A00B4919AD994BA1 /* ProgressAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProgressAnalyzer.swift"; sourceTree = "<group>"; };
+		253D373C183D4788927892DE /* WorkoutGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WorkoutGenerator.swift"; sourceTree = "<group>"; };
+		FDBDA7B80B174D71AF01D191 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppStore.swift"; sourceTree = "<group>"; };
+		410DE8AAEAFC4D12BF264E9B /* AssistantView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AssistantView.swift"; sourceTree = "<group>"; };
+		0609B3A3E24F4E05A4F95A42 /* ExerciseDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ExerciseDetailView.swift"; sourceTree = "<group>"; };
+		0F69FEC0DA184FC3B2342E20 /* ExerciseLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ExerciseLibraryView.swift"; sourceTree = "<group>"; };
+		225E23627F4E4716ADD8DF9A /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HomeView.swift"; sourceTree = "<group>"; };
+		6A83674146CD426F9DFE7855 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "OnboardingView.swift"; sourceTree = "<group>"; };
+		5FBE90E515F44C3882E7A5A2 /* EditProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EditProfileView.swift"; sourceTree = "<group>"; };
+		7C1E114CA93E4716B4182325 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProfileView.swift"; sourceTree = "<group>"; };
+		83100A2AA3534394A1CC7FE5 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
+		5C7BF764D0174760974E784D /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HistoryView.swift"; sourceTree = "<group>"; };
+		7B25CC346C3F447691FE4E5B /* ProgressDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProgressDashboardView.swift"; sourceTree = "<group>"; };
+		0F2E9B87256F46E1ACE75614 /* WeeklyPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WeeklyPlanView.swift"; sourceTree = "<group>"; };
+		D19A10103A964D9D9FF6477F /* WorkoutSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WorkoutSessionView.swift"; sourceTree = "<group>"; };
+		5A473A093F584A1C9FBBF0DC /* WorkoutSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WorkoutSheets.swift"; sourceTree = "<group>"; };
+		E79F06A775D745529B09113D /* AthleticaAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AthleticaAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5449889017404F1591BC62EB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		86A8FD84A274451DADF7EA0E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E21C1E88087041809E8A7243 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9C861C0E4D16474685FA4EEB = {
+			isa = PBXGroup;
+			children = (
+				4E7B32CE8D38444A8BB4AECB /* AthleticaAI */,
+				C7D2FEA08D68471FA6B634FA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C7D2FEA08D68471FA6B634FA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E79F06A775D745529B09113D /* AthleticaAI.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4E7B32CE8D38444A8BB4AECB /* AthleticaAI */ = {
+			isa = PBXGroup;
+			children = (
+				42AA9F5821BA4E67B100AE8C /* Data */,
+				13F5D1C3EEEB45A1B9F40399 /* Design */,
+				D30CFE838B594B1F8C547FBC /* Models */,
+				F51E425F10344576B77FE51B /* Services */,
+				9729473B213346E6A40B45FB /* ViewModels */,
+				3EC5F0FED7A748F78C774057 /* Views */,
+				5449889017404F1591BC62EB /* Assets.xcassets */,
+				144E95C8E160449FB0319128 /* AthleticaAIApp.swift */,
+				04F704CA22234BDB932FEEA7 /* ContentView.swift */,
+				86A8FD84A274451DADF7EA0E /* Info.plist */,
+			);
+			path = AthleticaAI;
+			sourceTree = "<group>";
+		};
+		42AA9F5821BA4E67B100AE8C /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				E05CD496B8084E5C9EAC04A2 /* ExerciseCatalog.swift */,
+			);
+			path = "Data";
+			sourceTree = "<group>";
+		};
+		13F5D1C3EEEB45A1B9F40399 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				0092E91B05F743D8A725A4C1 /* Components.swift */,
+				271D01B0558F449693B9AABF /* Theme.swift */,
+			);
+			path = "Design";
+			sourceTree = "<group>";
+		};
+		D30CFE838B594B1F8C547FBC /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2B5A4470D22D438BB3A57690 /* Exercise.swift */,
+				4698C04027F74449B51D6B02 /* ProgressModels.swift */,
+				AF6A7EE471B646358DD25E9F /* UserProfile.swift */,
+				26C86D409FAD4F338C8C882A /* WorkoutModels.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		F51E425F10344576B77FE51B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				4196F7EE32DA4BC9BDA7F757 /* AIService.swift */,
+				70C15B27A00B4919AD994BA1 /* ProgressAnalyzer.swift */,
+				253D373C183D4788927892DE /* WorkoutGenerator.swift */,
+			);
+			path = "Services";
+			sourceTree = "<group>";
+		};
+		9729473B213346E6A40B45FB /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				FDBDA7B80B174D71AF01D191 /* AppStore.swift */,
+			);
+			path = "ViewModels";
+			sourceTree = "<group>";
+		};
+		3EC5F0FED7A748F78C774057 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3859DF8D3ED6450AB2ACB205 /* Assistant */,
+				1F237EF607724007818977D7 /* Exercises */,
+				E9C3A3923F8F446CB3174071 /* Home */,
+				A97084E82DF149A085952FD7 /* Onboarding */,
+				4E755680C8484A91AC8B0DED /* Profile */,
+				4404119BD1084729B854DAE2 /* Progress */,
+				084AA3AA69A34B14997953AD /* Workout */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		3859DF8D3ED6450AB2ACB205 /* Assistant */ = {
+			isa = PBXGroup;
+			children = (
+				410DE8AAEAFC4D12BF264E9B /* AssistantView.swift */,
+			);
+			path = "Assistant";
+			sourceTree = "<group>";
+		};
+		1F237EF607724007818977D7 /* Exercises */ = {
+			isa = PBXGroup;
+			children = (
+				0609B3A3E24F4E05A4F95A42 /* ExerciseDetailView.swift */,
+				0F69FEC0DA184FC3B2342E20 /* ExerciseLibraryView.swift */,
+			);
+			path = "Exercises";
+			sourceTree = "<group>";
+		};
+		E9C3A3923F8F446CB3174071 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				225E23627F4E4716ADD8DF9A /* HomeView.swift */,
+			);
+			path = "Home";
+			sourceTree = "<group>";
+		};
+		A97084E82DF149A085952FD7 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				6A83674146CD426F9DFE7855 /* OnboardingView.swift */,
+			);
+			path = "Onboarding";
+			sourceTree = "<group>";
+		};
+		4E755680C8484A91AC8B0DED /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				5FBE90E515F44C3882E7A5A2 /* EditProfileView.swift */,
+				7C1E114CA93E4716B4182325 /* ProfileView.swift */,
+				83100A2AA3534394A1CC7FE5 /* SettingsView.swift */,
+			);
+			path = "Profile";
+			sourceTree = "<group>";
+		};
+		4404119BD1084729B854DAE2 /* Progress */ = {
+			isa = PBXGroup;
+			children = (
+				5C7BF764D0174760974E784D /* HistoryView.swift */,
+				7B25CC346C3F447691FE4E5B /* ProgressDashboardView.swift */,
+			);
+			path = "Progress";
+			sourceTree = "<group>";
+		};
+		084AA3AA69A34B14997953AD /* Workout */ = {
+			isa = PBXGroup;
+			children = (
+				0F2E9B87256F46E1ACE75614 /* WeeklyPlanView.swift */,
+				D19A10103A964D9D9FF6477F /* WorkoutSessionView.swift */,
+				5A473A093F584A1C9FBBF0DC /* WorkoutSheets.swift */,
+			);
+			path = "Workout";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		93D318F907E54DC09CCCDFFE /* AthleticaAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3FEB48957A21445FB52543B0 /* Build configuration list for PBXNativeTarget "AthleticaAI" */;
+			buildPhases = (
+				98821FFC05CB467EBE264F30 /* Sources */,
+				E21C1E88087041809E8A7243 /* Frameworks */,
+				800AA2AA75314AC8B199A510 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AthleticaAI;
+			productName = AthleticaAI;
+			productReference = E79F06A775D745529B09113D /* AthleticaAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		30A6F6C5330B40D1A9B773CA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1530;
+				LastUpgradeCheck = 1530;
+				TargetAttributes = {
+					93D318F907E54DC09CCCDFFE = {
+						CreatedOnToolsVersion = 15.3;
+					};
+				};
+			};
+			buildConfigurationList = F2DAC768436E4A5B92EB81C4 /* Build configuration list for PBXProject "AthleticaAI" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "pt-BR";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"pt-BR",
+				Base,
+			);
+			mainGroup = 9C861C0E4D16474685FA4EEB;
+			productRefGroup = C7D2FEA08D68471FA6B634FA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				93D318F907E54DC09CCCDFFE /* AthleticaAI */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		800AA2AA75314AC8B199A510 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA5B4313AF124ADAAFA0D9B8 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		98821FFC05CB467EBE264F30 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5D5CD641A915465389CD00C8 /* AthleticaAIApp.swift in Sources */,
+				7E45B1FEB5F6461B8D7DAF66 /* ContentView.swift in Sources */,
+				1C7EC41B295848CA9572FB9D /* ExerciseCatalog.swift in Sources */,
+				95C2E7B9F76145589A5BCA02 /* Components.swift in Sources */,
+				6D9B6378CBF84EF09A310BD0 /* Theme.swift in Sources */,
+				65072E0BB7AF4F449EF9D050 /* Exercise.swift in Sources */,
+				2AB872AEE49D49CFAB60690A /* ProgressModels.swift in Sources */,
+				9CD1CE6EDF3B410B8D529E32 /* UserProfile.swift in Sources */,
+				A415FC3FC3774E42BFDA23EB /* WorkoutModels.swift in Sources */,
+				0C74A770C118484BB3E7DDBE /* AIService.swift in Sources */,
+				6F965DFBA0D543FF8113D7E8 /* ProgressAnalyzer.swift in Sources */,
+				036A3C1626A343EE9A422A12 /* WorkoutGenerator.swift in Sources */,
+				E339C81BE4754EBDAC3323F7 /* AppStore.swift in Sources */,
+				4EEA174323CC4EC6B8D72DCE /* AssistantView.swift in Sources */,
+				47BA57B7BA3E482885B9F405 /* ExerciseDetailView.swift in Sources */,
+				476789E09EEA471BB4D04081 /* ExerciseLibraryView.swift in Sources */,
+				C7E0EB42909B4E4AA45E7F70 /* HomeView.swift in Sources */,
+				1D5D34FB2D814337ADF937CE /* OnboardingView.swift in Sources */,
+				91D21559C5B947FD8A992E4B /* EditProfileView.swift in Sources */,
+				CD234F81D2A842CAA1E44451 /* ProfileView.swift in Sources */,
+				9F80A6E0830E44B59B1033BC /* SettingsView.swift in Sources */,
+				6723756FA248441BAB0B19FC /* HistoryView.swift in Sources */,
+				53F4943EA3024B499057E7D0 /* ProgressDashboardView.swift in Sources */,
+				9C4263B5F4B14C71880307C4 /* WeeklyPlanView.swift in Sources */,
+				6E36AD2F64F0477DABBEA8FF /* WorkoutSessionView.swift in Sources */,
+				A901FA6CD07342EAA2B575C7 /* WorkoutSheets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0C395F2170E64DA2BD8DF8FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+\t\t\t\tALWAYS_SEARCH_USER_PATHS = NO;
+\t\t\t\tASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+\t\t\t\tCLANG_ANALYZER_NONNULL = YES;
+\t\t\t\tCLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+\t\t\t\tCLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+\t\t\t\tCLANG_ENABLE_MODULES = YES;
+\t\t\t\tCLANG_ENABLE_OBJC_ARC = YES;
+\t\t\t\tCLANG_ENABLE_OBJC_WEAK = YES;
+\t\t\t\tCLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+\t\t\t\tCLANG_WARN_BOOL_CONVERSION = YES;
+\t\t\t\tCLANG_WARN_COMMA = YES;
+\t\t\t\tCLANG_WARN_CONSTANT_CONVERSION = YES;
+\t\t\t\tCLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+\t\t\t\tCLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+\t\t\t\tCLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+\t\t\t\tCLANG_WARN_EMPTY_BODY = YES;
+\t\t\t\tCLANG_WARN_ENUM_CONVERSION = YES;
+\t\t\t\tCLANG_WARN_INFINITE_RECURSION = YES;
+\t\t\t\tCLANG_WARN_INT_CONVERSION = YES;
+\t\t\t\tCLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+\t\t\t\tCLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+\t\t\t\tCLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+\t\t\t\tCLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+\t\t\t\tCLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+\t\t\t\tCLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+\t\t\t\tCLANG_WARN_STRICT_PROTOTYPES = YES;
+\t\t\t\tCLANG_WARN_SUSPICIOUS_MOVE = YES;
+\t\t\t\tCLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+\t\t\t\tCLANG_WARN_UNREACHABLE_CODE = YES;
+\t\t\t\tCLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+\t\t\t\tCOPY_PHASE_STRIP = NO;
+\t\t\t\tENABLE_STRICT_OBJC_MSGSEND = YES;
+\t\t\t\tGCC_C_LANGUAGE_STANDARD = gnu17;
+\t\t\t\tGCC_NO_COMMON_BLOCKS = YES;
+\t\t\t\tGCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+\t\t\t\tGCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+\t\t\t\tGCC_WARN_UNDECLARED_SELECTOR = YES;
+\t\t\t\tGCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+\t\t\t\tGCC_WARN_UNUSED_FUNCTION = YES;
+\t\t\t\tGCC_WARN_UNUSED_VARIABLE = YES;
+\t\t\t\tIPHONEOS_DEPLOYMENT_TARGET = 17.0;
+\t\t\t\tLOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+\t\t\t\tMTL_FAST_MATH = YES;
+\t\t\t\tSDKROOT = iphoneos;
+\t\t\t\tSWIFT_VERSION = 5.0;
+
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		59FADFA97DDC47BFB788BC42 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+\t\t\t\tALWAYS_SEARCH_USER_PATHS = NO;
+\t\t\t\tASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+\t\t\t\tCLANG_ANALYZER_NONNULL = YES;
+\t\t\t\tCLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+\t\t\t\tCLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+\t\t\t\tCLANG_ENABLE_MODULES = YES;
+\t\t\t\tCLANG_ENABLE_OBJC_ARC = YES;
+\t\t\t\tCLANG_ENABLE_OBJC_WEAK = YES;
+\t\t\t\tCLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+\t\t\t\tCLANG_WARN_BOOL_CONVERSION = YES;
+\t\t\t\tCLANG_WARN_COMMA = YES;
+\t\t\t\tCLANG_WARN_CONSTANT_CONVERSION = YES;
+\t\t\t\tCLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+\t\t\t\tCLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+\t\t\t\tCLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+\t\t\t\tCLANG_WARN_EMPTY_BODY = YES;
+\t\t\t\tCLANG_WARN_ENUM_CONVERSION = YES;
+\t\t\t\tCLANG_WARN_INFINITE_RECURSION = YES;
+\t\t\t\tCLANG_WARN_INT_CONVERSION = YES;
+\t\t\t\tCLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+\t\t\t\tCLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+\t\t\t\tCLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+\t\t\t\tCLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+\t\t\t\tCLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+\t\t\t\tCLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+\t\t\t\tCLANG_WARN_STRICT_PROTOTYPES = YES;
+\t\t\t\tCLANG_WARN_SUSPICIOUS_MOVE = YES;
+\t\t\t\tCLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+\t\t\t\tCLANG_WARN_UNREACHABLE_CODE = YES;
+\t\t\t\tCLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+\t\t\t\tCOPY_PHASE_STRIP = NO;
+\t\t\t\tENABLE_STRICT_OBJC_MSGSEND = YES;
+\t\t\t\tGCC_C_LANGUAGE_STANDARD = gnu17;
+\t\t\t\tGCC_NO_COMMON_BLOCKS = YES;
+\t\t\t\tGCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+\t\t\t\tGCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+\t\t\t\tGCC_WARN_UNDECLARED_SELECTOR = YES;
+\t\t\t\tGCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+\t\t\t\tGCC_WARN_UNUSED_FUNCTION = YES;
+\t\t\t\tGCC_WARN_UNUSED_VARIABLE = YES;
+\t\t\t\tIPHONEOS_DEPLOYMENT_TARGET = 17.0;
+\t\t\t\tLOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+\t\t\t\tMTL_FAST_MATH = YES;
+\t\t\t\tSDKROOT = iphoneos;
+\t\t\t\tSWIFT_VERSION = 5.0;
+
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		36977B6480D74AB6A70A1DB5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AthleticaAI/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Athletica AI";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.athletica.ai;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		6681EB498C754E18B1ED31DC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AthleticaAI/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Athletica AI";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.athletica.ai;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F2DAC768436E4A5B92EB81C4 /* Build configuration list for PBXProject "AthleticaAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0C395F2170E64DA2BD8DF8FB /* Debug */,
+				59FADFA97DDC47BFB788BC42 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3FEB48957A21445FB52543B0 /* Build configuration list for PBXNativeTarget "AthleticaAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				36977B6480D74AB6A70A1DB5 /* Debug */,
+				6681EB498C754E18B1ED31DC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 30A6F6C5330B40D1A9B773CA /* Project object */;
+}
