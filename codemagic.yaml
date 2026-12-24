@@ -1,7 +1,7 @@
 
 workflows:
   athletica-ios:
-    name: Athletica AI - Diagnostic
+    name: Athletica AI - Unsigned IPA
     instance_type: mac_mini_m2
     max_build_duration: 60
 
@@ -9,33 +9,52 @@ workflows:
       xcode: latest
 
     scripts:
-      - name: Diagnose project structure
-        script: |
-          echo "=== ROOT DIRECTORY ==="
-          pwd
-          ls -la
-
-          echo "=== FIND XCODE PROJECTS ==="
-          find . -name "*.xcodeproj" -o -name "*.xcworkspace"
-
-          echo "=== FIND PROJECT FILE ==="
-          find . -name "project.pbxproj"
-
-          echo "=== FIND SWIFT FILES ==="
-          find . -name "*.swift" | head -40
-
-      - name: Inspect Xcode project
+      - name: Locate Xcode project
         script: |
           PROJECT=$(find . -name "*.xcodeproj" -print -quit)
 
           if [ -z "$PROJECT" ]; then
-            echo "ERROR: No Xcode project found"
+            echo "ERROR: Xcode project not found"
             exit 1
           fi
 
-          echo "Found: $PROJECT"
-          xcodebuild -version
-          xcodebuild -list -project "$PROJECT" 2>&1 || true
+          echo "Project: $PROJECT"
+          xcodebuild -list -project "$PROJECT"
+
+      - name: Build iOS application
+        script: |
+          PROJECT=$(find . -name "*.xcodeproj" -print -quit)
+
+          xcodebuild \
+            -project "$PROJECT" \
+            -scheme AthleticaAI \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+
+      - name: Package unsigned IPA
+        script: |
+          APP_PATH=$(find build/Build/Products/Release-iphoneos \
+            -maxdepth 1 -name "*.app" -print -quit)
+
+          if [ -z "$APP_PATH" ]; then
+            echo "ERROR: Compiled .app not found"
+            exit 1
+          fi
+
+          mkdir -p build/Payload
+          cp -R "$APP_PATH" build/Payload/
+
+          cd build
+          zip -r AthleticaAI-unsigned.ipa Payload
+
+          echo "IPA CREATED SUCCESSFULLY"
 
     artifacts:
-      - "*.log"
+      - build/AthleticaAI-unsigned.ipa
+      - /tmp/xcodebuild_logs/*.log
