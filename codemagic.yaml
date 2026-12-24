@@ -1,7 +1,7 @@
 
 workflows:
   athletica-ios:
-    name: Athletica AI - iOS Build
+    name: Athletica AI - Diagnostic
     instance_type: mac_mini_m2
     max_build_duration: 60
 
@@ -9,24 +9,33 @@ workflows:
       xcode: latest
 
     scripts:
-      - name: Check project
+      - name: Diagnose project structure
         script: |
+          echo "=== ROOT DIRECTORY ==="
+          pwd
           ls -la
-          ls -la AthleticaAI
-          xcodebuild -list -project AthleticaAI/AthleticaAI.xcodeproj
 
-      - name: Build iOS app
+          echo "=== FIND XCODE PROJECTS ==="
+          find . -name "*.xcodeproj" -o -name "*.xcworkspace"
+
+          echo "=== FIND PROJECT FILE ==="
+          find . -name "project.pbxproj"
+
+          echo "=== FIND SWIFT FILES ==="
+          find . -name "*.swift" | head -40
+
+      - name: Inspect Xcode project
         script: |
-          xcodebuild \
-            -project AthleticaAI/AthleticaAI.xcodeproj \
-            -scheme AthleticaAI \
-            -configuration Release \
-            -sdk iphoneos \
-            -destination 'generic/platform=iOS' \
-            -derivedDataPath build \
-            CODE_SIGNING_ALLOWED=NO \
-            build
+          PROJECT=$(find . -name "*.xcodeproj" -print -quit)
+
+          if [ -z "$PROJECT" ]; then
+            echo "ERROR: No Xcode project found"
+            exit 1
+          fi
+
+          echo "Found: $PROJECT"
+          xcodebuild -version
+          xcodebuild -list -project "$PROJECT" 2>&1 || true
 
     artifacts:
-      - build/Build/Products/Release-iphoneos/*.app
-      - /tmp/xcodebuild_logs/*.log
+      - "*.log"
